@@ -2,9 +2,9 @@
 
 **Suggested H1:** Kids Pillows and Throws
 
-**SEO title:** Decorative Pillows for Kids' Rooms | Homes N Beyond
+**SEO title:** Decorative Kids Pillows and Cushions | Homes N Beyond
 
-**Meta description:** Give a child's room a playful finishing touch with decorative pillows from Homes N Beyond. Explore shaped, embroidered and character-inspired designs.
+**Meta description:** Shop decorative pillows for kids at Homes N Beyond. Find playful shaped cushions and embroidered designs for bedrooms, reading corners and play spaces.
 
 **Suggested URL:** `/collections/pillows-and-throws` (keep the existing URL)
 
@@ -12,67 +12,63 @@
 
 ## Short category introduction (above the product grid)
 
-Sometimes it is the little details that make a child's room feel complete. A flower-shaped cushion on a chair or a favourite character on the bed can add a touch of fun without changing the whole room. Explore **kids pillows and throws** at Homes N Beyond, with shaped and embroidered designs inspired by animals, vehicles, flowers and playful messages. Check each listing for its dimensions, materials and care instructions.
+A little butterfly on a chair, a flower cushion by the window or a dinosaur beside the books: small details can make a child's corner feel personal. The **kids pillows and throws** collection at Homes N Beyond features shaped and decorative pillows with playful designs, embroidered details and cheerful motifs. Take a look at the styles and check the dimensions and care information before choosing one.
 
 ---
 
 ## Category content (place below the product grid)
 
-### Small details, plenty of character
+### A cushion can change the feel of a corner
 
-Decorative pillows are an easy way to bring a child's interests into their room. They can sit on a reading chair, add colour to a bed during the day or make a quiet corner feel more inviting. When choosing one, think about where it will go and how much space you have. A large shaped cushion can become a focal point, while a smaller design can sit neatly alongside existing bedding.
+You may not need to change the bedspread or move the furniture to give a child's room a fresh look. A decorative pillow can bring in a new colour or pick up a theme already in the room. Try one on a reading chair, a window seat or the bed during the day. The right size matters: a large shaped cushion needs more room than a small square one, so check the measurements before deciding where it will go.
 
-### Take a look at the shapes and designs
+### Shapes with their own personality
 
-This collection has included FlutterBloom Shaped Pillow, TruckMate Shaped Pillow, SunnyBloom Flower Pillow and DinoBuddy Shaped Pillow. There are also designs with words and embroidered details, such as the “Being Weird is Beautiful” Embroidered Throw Pillow and Garden of Courage Pillow. Each has a different look, so the product photographs are useful for seeing the shape, colours and details up close.
+The range has previously included FlutterBloom Shaped Pillow, TruckMate Shaped Pillow, SunnyBloom Flower Pillow and DinoBuddy Shaped Pillow. There are also more message-led and embroidered styles, including the “Being Weird is Beautiful” Embroidered Throw Pillow and Garden of Courage Pillow. The designs are quite different from one another, which gives you room to choose something that suits the child's interests rather than trying to make every cushion match.
 
-### Choosing a pillow for the space
+### Think about where it will sit
 
-Before adding a cushion to your basket, check its listed measurements. Consider whether it is meant to sit against the headboard, on a chair or in a reading nook. The shape matters too: a flower or butterfly pillow will take up space differently from a regular square cushion. Use the product images alongside the dimensions to picture how it may look in the room.
+A pillow that looks small in a product photograph can take up more space than expected, especially if it has an unusual outline. Check the width and height listed on the product page. If you are buying it for a chair or reading nook, measure that spot too. The product images are useful for seeing the shape and finish, but the written dimensions are the better guide to size.
 
-### Details worth checking before you order
+### Fabric and care are part of the choice
 
-- **Size:** Look at the stated width, height or diameter. Shaped pillows can take up more room than their appearance in a photograph suggests.
-- **Fabric:** Check the material composition given on the product page.
-- **Filling:** Read the listed filling details rather than assuming all cushions use the same material.
-- **Finish:** Embroidery, appliqué and other decorative details may need particular care.
-- **Cleaning:** Follow the cleaning instructions for the specific pillow.
+Before ordering, look at the material and filling information supplied for the specific pillow. Embroidery and other decorative finishes may need a little extra care, so read the cleaning instructions as well. Do not assume that a shaped cushion can be washed in the same way as a plain pillow.
 
-### An easy bedroom refresh
+### Pairing pillows with the rest of the room
 
-You do not have to replace the bedding to change the feel of a room. Try picking one colour from the quilt or curtains and choosing a cushion that brings it out. If the room already has a bold print, a simpler pillow can balance it. If the bedding is plain, a shaped or embroidered design can add the detail that is missing.
+If the bedding already has a strong print, a simpler cushion can keep the room from feeling too busy. On a plain bed, a flower, butterfly or dinosaur shape can become the detail that draws the eye. There is no need to buy a matching set; choosing one or two colours that already appear in the room is often enough.
 
-### A personal gift for a young child
+### A small gift with a personal touch
 
-A pillow can be a thoughtful gift when you know the child's favourite animals, colours or interests. A truck, dinosaur or flower design can feel more personal than a generic room accessory. Check the dimensions and care details before buying, particularly if the pillow has embroidery or a shaped construction.
+A decorative pillow makes a nice gift when you know what a child likes. A truck for a vehicle enthusiast, a dinosaur for an animal lover or a bright flower for a colourful room can feel more considered than a generic accessory. Check the size and care details before buying, particularly for designs with embroidery or unusual shapes.
 
-### A note on pillows and infant sleep
+### Keep decorative cushions out of infant sleep spaces
 
-These products are decorative cushions, not infant sleep accessories. Keep pillows and cushions out of an infant's sleep space. For babies, follow current safe-sleep guidance and your paediatrician's advice. For older children, use decorative pillows in an age-appropriate way and follow the product's intended-use instructions.
+These pillows are decorative room accessories. They should not be placed in an infant's cot or sleep space. For babies, keep the sleep area clear of pillows, cushions, loose bedding and soft toys, and follow current safe-sleep advice. For older children, use the products in line with their intended purpose and age guidance.
 
 ---
 
 ## Frequently asked questions
 
-### What kinds of pillows are in the Homes N Beyond collection?
+### What types of kids pillows are available?
 
-The collection has featured shaped cushions, decorative pillows and embroidered designs. Examples include butterfly, truck, flower and dinosaur-inspired styles. Check the live collection for the designs currently available.
+The collection has previously featured shaped cushions and decorative pillows, including butterfly, truck, flower and dinosaur designs, as well as embroidered styles. Check the live collection to see what is currently available.
 
-### How do I know if a decorative pillow will fit the space?
+### How do I choose the right pillow size?
 
-Read the product dimensions and compare them with the area where you plan to place it. Remember that shaped cushions may need more surrounding space than a standard square pillow.
+Use the dimensions on the product page and compare them with the place where you want to use the cushion. For shaped designs, allow for the full width and height rather than judging by the photograph.
 
-### Are decorative pillows suitable for a baby's cot?
+### Can I put a decorative pillow in a baby's cot?
 
-No. Decorative pillows should not be placed in an infant's sleep space. Keep the cot clear of pillows, cushions, loose bedding and soft toys, and follow recognised safe-sleep guidance.
+No. Keep pillows and cushions out of an infant's sleep space. Follow recognised safe-sleep guidance and your paediatrician's advice.
 
-### How should I clean a decorative pillow?
+### How should I clean these pillows?
 
-Check the care instructions on its product page. The right method can depend on the fabric, filling and embroidered or decorative finish.
+Care depends on the fabric, filling and decorative finish. Follow the cleaning instructions listed for the individual product.
 
-### Can I use these pillows to decorate a child's bed?
+### Are decorative pillows useful for styling a child's room?
 
-They can add colour and personality to a room when used as decorative accessories. Remove pillows and cushions from the sleep area for infants, and follow age-appropriate guidance for older children.
+Yes. They can add colour or carry a theme into a bed, chair or reading corner. Use them as decorative accessories and follow age-appropriate guidance.
 
 ---
 
@@ -80,9 +76,9 @@ They can add colour and personality to a room when used as decorative accessorie
 
 - **Primary keyword:** kids pillows and throws
 - **Secondary keywords:** kids decorative pillows, shaped pillows for kids, kids throw pillows, decorative cushions for kids, children's room cushions.
-- The collection name includes “Throws”, but the previously inspected products were mainly pillows and cushions. Do not imply a broad throw range unless throw products are present.
-- Keep the intro above the product grid and the more detailed content below it.
-- Add contextual links to Kids Bedding, Quilt and Comforters and Play Mats where relevant.
-- The page previously showed six products: FlutterBloom Shaped Pillow, TruckMate Shaped Pillow, SunnyBloom Flower Pillow, DinoBuddy Shaped Pillow, “Being Weird is Beautiful” Embroidered Throw Pillow and Garden of Courage Pillow. Recheck the current collection before publishing.
-- Confirm materials, filling, dimensions and care instructions on individual listings.
-- Do not describe decorative pillows as suitable for infant sleep or make unsupported claims about hypoallergenic filling, organic materials, certifications or safety testing.
+- The collection name includes “Throws”, but the products previously checked were mainly pillows and cushions. Only describe throws if they are present in the live collection.
+- Keep the intro above the product grid and the fuller copy below it.
+- Link to Kids Bedding, Quilt and Comforters and Play Mats where relevant.
+- Previously listed products included FlutterBloom Shaped Pillow, TruckMate Shaped Pillow, SunnyBloom Flower Pillow, DinoBuddy Shaped Pillow, “Being Weird is Beautiful” Embroidered Throw Pillow and Garden of Courage Pillow. Verify current product names and availability.
+- Confirm material, filling, dimensions and cleaning instructions against each product page.
+- Do not claim infant sleep suitability, hypoallergenic filling, organic materials, certifications or safety testing without documentation.
