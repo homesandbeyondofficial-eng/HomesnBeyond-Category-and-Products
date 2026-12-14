@@ -8,3 +8,5 @@ Full draft text applied live on 2026-11-21 08:57 UTC (replaces the condensed ver
 - Baby Quilts collection updated 2026-12-03 from drafts/baby-quilts/category-page.md (intro in description, guide + FAQ in custom.seo_guide, SEO title/meta). Previous SEO values in backup/baby-quilts-collection-before.md.
 
 - Sleeping Bag collection updated 2026-12-09 from drafts/sleeping-bag/category-page.md (intro in description, guide + FAQ in custom.seo_guide, SEO title/meta). Description and SEO fields were empty before.
+
+- 2026-12-14: Quilt and Comforters, Pillows and Throws, Play Mats and Diaper Changing Mat collections updated from their drafts (intro in description, guide + FAQ in custom.seo_guide, SEO title/meta). Previous SEO values in backup/four-collections-before.md. Corrections vs draft: Pillows (removed two products and embroidery claims not in the live collection; meta description reworded), Quilt and Comforters (size/contents wording adjusted: live products are Twin/Queen duvet cover + pillow shams).
