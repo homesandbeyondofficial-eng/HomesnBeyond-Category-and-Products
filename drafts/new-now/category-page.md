@@ -1,10 +1,10 @@
 # New & Now Collection
 
-**Suggested H1:** New & Now Collection
+**Suggested H1:** New & Now
 
 **SEO title:** New Arrivals for Baby, Kids & Home | Homes N Beyond
 
-**Meta description:** See what's new at Homes N Beyond. Browse recently added baby quilts, kids bedding and home pieces, with product details and sizes listed on each page.
+**Meta description:** Take a look at the latest additions at Homes N Beyond. Browse a changing selection for baby, kids and home, with details on every product page.
 
 **Suggested URL:** `/collections/new-now` (keep the existing URL)
 
@@ -12,66 +12,68 @@
 
 ## Short category introduction (above the product grid)
 
-Looking for something newly added to Homes N Beyond? The **New & Now collection** brings together a changing mix of designs across baby, kids and home. You may find nursery quilts, kids bedding and other pieces in one place, making it easy to see what's recently been added without visiting each category separately.
+A new print, a fresh nursery idea or something different for a child's room: the **New & Now** page is where you can see a selection of recent additions to Homes N Beyond. It brings products from different parts of the store together, so the range may look a little different each time you visit.
 
-The selection can change as products are added or removed. Open an individual listing to check its size, material, design details, availability and care instructions.
+Found something you like? Open its product page to check the size, material, what's included and current availability.
 
 ---
 
 ## Category content (place below the product grid)
 
-### Browse the latest additions in one place
+### A changing collection to come back to
 
-New & Now is a mixed collection, not a single product category. That means the products can serve different needs and spaces. You might be comparing a baby quilt with a kids quilt set, or looking for a new design for a room. Use the product titles and descriptions to identify the item type before comparing options.
+Unlike a page devoted to one type of product, New & Now brings together a mix. The products shown here may be intended for babies, children or different parts of the home. That makes it a useful page to browse when you are open to ideas, but it also means each item needs to be considered on its own.
 
-### New designs for baby and nursery spaces
+### Shopping for a baby or nursery
 
-The collection can include baby quilts and nursery pieces with different prints and themes. If you are choosing something for a cot or crib, check the product dimensions and read what is included. Do not assume that every quilt or nursery item is part of a multi-piece bedding set.
+If a product catches your eye for a nursery, check what it is designed to be and how it is sized. A baby quilt, for example, is not the same purchase as a multi-piece crib bedding set. Read the description and included-items list rather than relying on the main photograph to tell you what comes in the package.
 
-### Fresh ideas for kids' bedrooms
+### Looking for something for a child's room?
 
-Kids' bedding designs can give a room a new look without changing the whole space. Compare the quilt or set dimensions with the bed, and check whether pillow shams or other matching pieces are included. Product names and photographs can help you narrow down a style, while the listing provides the details needed before ordering.
+For kids' bedding, begin with the bed size. Compare the product measurements with the mattress and check whether the listing is for a quilt alone or a set with additional pieces. Prints and colours can help you choose a look, but the measurements and product details should settle whether it is the right item.
 
-### How to shop a mixed new-arrivals collection
+### Take a moment to check each listing
 
-- **Identify the product type:** Check whether the listing is for a baby quilt, kids quilt set or another item.
-- **Check the dimensions:** Compare the listed measurements with the bed, cot or space where the product will be used.
-- **Read the material details:** Fabric and filling can vary between products.
-- **Look at what's included:** Confirm whether the price is for one item or a coordinated set.
-- **Review care instructions:** Follow the product-specific washing and drying guidance.
-- **Check availability:** New arrivals and stock status can change.
+Because this page contains different product types, there is no single size guide that applies to everything. Before ordering:
 
-### Find a design that suits your room
+- Confirm the product type and intended use.
+- Compare its dimensions with the bed, cot or space you have.
+- Read the fabric and filling information where provided.
+- Check whether the listing includes one item or several pieces.
+- Follow the care instructions for that particular product.
+- Review availability and delivery information on the live product page.
 
-The collection brings together different colours, prints and themes. You can start with a design that catches your eye, then check the practical details such as size, material and care. For a coordinated room, browse the related category pages as well and compare matching products where available.
+### Finding pieces that work together
 
-### Gift ideas from the New & Now collection
+You may spot a design here that belongs with something you already own. If you are trying to coordinate a room, visit the relevant collection page and compare the available colours, prints and product sizes. Matching products should not be assumed to be available unless they are shown on the site.
 
-Recently added pieces can be a good place to look when you want a gift that feels different from the usual options. First confirm the recipient's age group and whether the item is intended for a baby, child or general home use. Then check the full product description so the dimensions and included pieces are clear.
+### Buying a new arrival as a gift
+
+This page can be a starting point when you are looking for a present, especially if you are not fixed on one product type. First check whether the item is for a baby, a child or general home use. Then look at the dimensions and included pieces so the recipient knows what to expect.
 
 ---
 
 ## Frequently asked questions
 
-### What is the New & Now collection at Homes N Beyond?
+### What is the New & Now page?
 
-It is a mixed collection that highlights selected products across the store. The current assortment can include baby quilts, kids' bedding and other recently listed items.
+It is a mixed collection featuring selected products from Homes N Beyond. It is not limited to one product category, and the assortment may change.
 
-### Does the New & Now collection only include new products?
+### What kinds of products will I find here?
 
-The collection is presented as a new-arrivals destination, but its assortment can change. Check the product listing and collection page for the current selection.
+The selection can include products from the baby, kids and home ranges. Check the live collection to see what is currently listed.
 
-### How often is the New & Now collection updated?
+### How often are new products added?
 
-The update schedule is not stated on the collection page. Visit the page to see the products currently listed.
+A fixed update schedule is not stated on the collection page. Visit the page to see the current selection.
 
-### How do I choose the right size from this collection?
+### How can I tell whether a product is a single item or a set?
 
-Start by identifying the product type, then compare the measurements on its product page with the intended bed, cot or space. Sizes are not interchangeable across product categories.
+Read the product title, description and included-items details. If anything is unclear, confirm it before ordering rather than assuming the photograph shows every piece.
 
-### Are matching pieces included with every product?
+### How do I check the right size?
 
-No. The contents depend on the individual listing. Check whether the product is a single quilt, a bedding set or another item before ordering.
+Use the measurements on the individual product page. Compare them with the bed, cot or space where you intend to use the item, as sizing varies between product types.
 
 ---
 
@@ -79,7 +81,7 @@ No. The contents depend on the individual listing. Check whether the product is 
 
 - **Primary keyword:** new arrivals
 - **Secondary keywords:** new arrivals for baby, kids bedding new arrivals, new baby products, new collection home decor, latest kids bedding
-- Keep the introduction short above the grid and place the shopping guide/FAQ below it.
-- This collection is mixed and its contents change. Avoid writing copy that implies every item is a quilt, baby product or bedding set.
-- Link to Baby Quilts, Quilt and Comforters, Baby Bedding Sets and relevant home categories only when those destinations match the products currently shown.
-- Recheck the live collection before publishing because the product mix and availability may change.
+- Keep the introduction short above the product grid and place the shopping guidance/FAQs below it.
+- This is a mixed collection. Do not imply that all products are quilts, bedding sets or baby products.
+- Link to Baby Quilts, Quilt and Comforters, Baby Bedding Sets and other relevant collections only when those categories match products currently shown.
+- Recheck the product mix before publishing; collection contents and stock can change.
