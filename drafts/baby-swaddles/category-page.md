@@ -4,7 +4,7 @@
 
 **SEO title:** Baby Swaddles for Newborns | Homes N Beyond
 
-**Meta description:** Browse baby swaddles at Homes N Beyond, with woodland, rainbow and star designs. Compare each swaddle's fabric, size and care details before choosing.
+**Meta description:** Shop baby swaddles at Homes N Beyond in Woodland Dreams, Rainbow Dreams and Little Star prints. View product details, sizes and care instructions.
 
 **Suggested URL:** `/collections/baby-swaddles` (keep the existing URL)
 
@@ -12,61 +12,61 @@
 
 ## Short category introduction (above the product grid)
 
-Add a soft finishing touch to your baby's early days with the **baby swaddles** at Homes N Beyond. This collection features three printed designs: Woodland Dreams, Rainbow Dreams and Little Star. Each has its own look, so you can choose a print that feels right for your nursery or makes a thoughtful baby gift.
+A first nursery collection often starts with the little things. At Homes N Beyond, the **baby swaddles** collection brings together three printed designs: Woodland Dreams, Rainbow Dreams and Little Star. Each has a different look, so take a look through the prints and choose the one you like.
 
-Before ordering, check the individual product page for the swaddle's fabric, dimensions and washing instructions.
+Wondering about the fabric or size? Those details can differ by product, so open the individual listing before you order.
 
 ---
 
 ## Category content (place below the product grid)
 
-### Choosing a baby swaddle
+### Three prints, three different looks
 
-A swaddle is often chosen for its feel, fit and ease of use. Start by reading the product details rather than choosing by print alone. Check the fabric composition, measurements and any instructions supplied with the product. These details help you understand what you are buying and whether it suits your needs.
+The collection is small and easy to browse. Woodland Dreams has a nature-inspired theme, Rainbow Dreams brings a brighter, playful look, and Little Star keeps to a simple star motif. If you are choosing a swaddle to go with a nursery theme, the product photos will help you compare the designs.
 
-### Explore the prints in this collection
+### Look beyond the print
 
-The current collection includes Woodland Dreams Baby Swaddle, Rainbow Dreams Baby Swaddle and Little Star Baby Swaddle. The prints offer three different styles, from a nature-inspired look to rainbows and simple star motifs. Open each listing to view the product images and confirm the details of that particular design.
+A swaddle may look just right in a photograph, but there are a few practical details worth checking first. Read the product description for the fabric composition and measurements. Check the care instructions too, particularly if you are buying it for regular use. Avoid assuming that the same specifications apply to all three designs.
 
-### What should you check before buying?
+### Buying a swaddle for a new baby
 
-- **Fabric:** Check the material stated on the product page. Do not assume every swaddle uses the same fabric.
-- **Size:** Compare the listed dimensions with your intended use.
-- **Design:** View the product photographs to see the print and overall appearance.
-- **Care:** Follow the washing and drying instructions provided for the specific swaddle.
-- **What's included:** Check the listing so you know exactly what will arrive.
+If this is a gift, it can help to ask the parents what they already have. Some families may have received several swaddles before the baby arrives. If you do not know their nursery colours, choose a print you think they will enjoy and make sure the product details suit what they need.
 
-### Baby swaddles as a newborn gift
+### A note on safe swaddling
 
-A printed baby swaddle can be a considered addition to a newborn gift. Woodland, rainbow and star designs are easy to pair with other nursery gifts. When buying for new parents, it is worth checking whether they already have swaddles and looking at the product specifications before placing an order.
+Swaddling is not suitable for every stage of a baby's development. Follow the instructions supplied with the product and current advice from your baby's healthcare professional. Always place a swaddled baby on their back, stop swaddling at the first signs of trying to roll, and do not use weighted swaddles. Keep the sleep area clear of loose items. If you are unsure whether swaddling is appropriate, ask your paediatrician.
 
-### Using a swaddle safely
+### Before you add one to your cart
 
-A product's name or appearance does not by itself tell you whether or how it should be used for infant sleep. Follow the product's instructions and current safe-sleep guidance from a recognised health authority. Stop swaddling when the baby shows signs of trying to roll, and do not use weighted swaddles. Keep the baby's sleep space clear and place the baby on their back. Ask your paediatrician about safe use if you are unsure.
+- Read the fabric details on the specific product page.
+- Check the stated dimensions rather than estimating from the photographs.
+- Look at the full print so you know which design you are ordering.
+- Read the washing and drying instructions.
+- Check the listing for exactly what is included.
 
 ---
 
 ## Frequently asked questions
 
-### What baby swaddle designs are available at Homes N Beyond?
+### Which baby swaddle designs can I find here?
 
-The collection currently lists Woodland Dreams Baby Swaddle, Rainbow Dreams Baby Swaddle and Little Star Baby Swaddle. Check the collection page for current availability.
+The collection features Woodland Dreams Baby Swaddle, Rainbow Dreams Baby Swaddle and Little Star Baby Swaddle. Availability may change, so check the live collection for the current selection.
 
-### How do I choose the right baby swaddle?
+### What fabric are the swaddles made from?
 
-Read the individual product page and compare the fabric, dimensions and care instructions. Choose based on the stated product details rather than the print alone.
+Check the product page for the exact fabric composition. Do not assume all designs have the same material.
 
-### Are all the baby swaddles made from the same fabric?
+### How do I choose a swaddle?
 
-The collection page does not provide a complete fabric specification for every design. Check the individual product listing for the exact material.
+Compare the stated size, fabric and care instructions, then choose a print you like. If the swaddle is intended for a particular use, make sure the product instructions support that use.
 
-### Can I give a baby swaddle as a baby shower gift?
+### Is a baby swaddle a suitable newborn gift?
 
-Yes, a swaddle can be a useful gift for a family preparing for a newborn. Check whether the parents need one and review the product's size and fabric details before buying.
+It can be a thoughtful addition to a newborn gift, especially if you know the family will use one. Check whether they already have swaddles and review the product details before buying.
 
-### Is it safe to swaddle a baby for sleep?
+### Can a baby stay swaddled while learning to roll?
 
-Swaddling needs to follow current safe-sleep guidance. Always place a swaddled baby on their back, stop swaddling as soon as they show signs of trying to roll, and avoid weighted swaddles. Ask your paediatrician if you need advice for your baby.
+No. Stop swaddling as soon as the baby shows signs of trying to roll. Follow current safe-sleep advice, place the baby on their back and avoid weighted swaddles. Ask your paediatrician if you need guidance.
 
 ---
 
@@ -74,7 +74,7 @@ Swaddling needs to follow current safe-sleep guidance. Always place a swaddled b
 
 - **Primary keyword:** baby swaddles
 - **Secondary keywords:** newborn baby swaddle, baby swaddle cloth, baby swaddle blanket, baby swaddle online, swaddle for newborn
-- Keep the short introduction above the product grid and the buying guide/FAQ below it.
-- Link naturally to Baby Bedding Sets, Baby Quilts and Newborn gift collections only if those pages are live and relevant.
-- Verify each product's fabric, dimensions and care instructions before adding specific claims.
-- Keep safe-sleep guidance current and avoid suggesting swaddling is suitable once a baby shows signs of rolling.
+- Keep the short introduction above the product grid; place the longer guidance and FAQs below.
+- Link to Baby Bedding Sets and Baby Quilts only where the links are useful to shoppers.
+- Confirm fabric, dimensions and care details on each live product page before adding specifics.
+- Review safe-sleep wording against current recognised guidance before publishing.
