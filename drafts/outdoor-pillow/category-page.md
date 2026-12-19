@@ -2,81 +2,69 @@
 
 **Suggested H1:** Outdoor Pillows
 
-**SEO title:** Outdoor Pillows for Patio & Garden | Homes N Beyond
+**SEO title:** Outdoor Pillows for Patio and Garden Seating | Homes N Beyond
 
-**Meta description:** Browse outdoor pillows at Homes N Beyond. Compare designs, dimensions and care details before choosing cushions for your outdoor seating.
+**Meta description:** Find outdoor pillows for patio, balcony and garden seating at Homes N Beyond. Browse the designs and check dimensions, materials and care details.
 
-**Suggested URL:** `/collections/outdoor-pillow` (keep the existing URL)
-
----
+**Suggested URL:** /collections/outdoor-pillow
 
 ## Short category introduction (above the product grid)
 
-A patio chair or garden bench can feel more inviting with a cushion or two. Explore **outdoor pillows** at Homes N Beyond and look through the designs available for your seating area. Before choosing, check each product page for its material, measurements and care instructions so you know whether it suits the place you have in mind.
-
----
+A couple of cushions can make a balcony chair or garden bench feel less bare. Browse the outdoor pillow designs at Homes N Beyond and see which ones suit your seating area. Before settling on a style, take a moment to check the product measurements and care details. Outdoor spaces vary, and a cushion that works well on a covered balcony may not be right for an exposed garden.
 
 ## Category content (place below the product grid)
 
-### Give your outdoor seating a little more character
+### Start with the spot you want to dress
 
-Outdoor seating can be quite simple: a bench, a pair of chairs or a small balcony set. Cushions add colour and make the area feel more considered. You might choose a design that blends with the plants and natural surroundings, or pick a contrasting print to make the seating stand out.
+Think about where the pillow will actually sit. Is it going on a chair beside the front door, a bench under a pergola or a sofa on a covered terrace? The setting makes a difference. A small chair may need just one compact cushion, while a long bench can take a pair of pillows in complementary designs.
 
-### Think about where the pillow will be used
+It is also worth considering how much shelter the area gets. Sun, rain and dust can affect fabrics over time. Check the product description for any specific guidance about outdoor use rather than assuming that every item in this collection is made for all weather.
 
-A covered balcony and an open garden are not the same setting. Before buying, think about how exposed the cushion will be to sun, rain, dust and moisture. Read the individual listing and do not leave a cushion outdoors unless its care and use details support that.
+### Measure before choosing a shape
 
-### Get the size right for your chair or bench
+It is easy to choose a cushion because you like the print, then find that it overwhelms the chair. Measure the seat or backrest and compare those measurements with the dimensions on the product page. If you are buying two or more pillows, check their sizes together. A balanced arrangement usually looks better than cushions that compete for the same space.
 
-A pillow that is too large can take up most of a small chair, while a very small one may not sit comfortably on a wider bench. Measure the seating area and compare it with the dimensions provided on the product page. If you are buying more than one, check whether the sizes and designs work together.
+### Let the colours do some of the work
 
-### Choosing a colour and pattern
+Outdoor furniture is often made from wood, metal, cane or woven materials. A pillow can soften those surfaces or add a colour that is missing from the space. If the furniture already has a strong finish, a quieter print may be enough. For a plain bench or chair, a more noticeable pattern can give the area a focal point.
 
-Outdoor pillows are a simple way to bring another colour into the space. Look at the surrounding furniture, floor and plants before picking a design. Neutral shades can sit quietly with wood or woven furniture, while a brighter print can add contrast. Screen settings can affect how colours appear in product photographs.
+Look at the other colours nearby too: plant pots, rugs, walls and even the view from the seating area. You do not have to match everything exactly. A colour that appears in one or two other details is often enough to make the arrangement feel connected.
 
-### Before ordering outdoor cushions
+### Check the product details, not just the photograph
 
-- Measure the chair, bench or seating area.
-- Check the listed pillow dimensions.
-- Read the product details for material and construction.
-- Look for care guidance relevant to the intended location.
-- Confirm whether the listing is for a cover, a filled pillow or another configuration.
+Product images help you picture how a pillow might look, but they do not tell you everything. Read the listing to find out whether you are buying a filled pillow or a cover, and check the stated fabric, dimensions and care instructions. If a weather-related feature matters to you, look for that feature to be clearly mentioned on the product page.
 
-### Keep outdoor pillows in good condition
+### Looking after outdoor pillows
 
-How you care for an outdoor cushion depends on its fabric and construction. Follow the instructions on the product page. When cushions are not in use, storing them in a dry, sheltered place can help limit unnecessary exposure to changing weather. Do not assume that a product is waterproof, fade-resistant or machine washable unless those features are stated for that particular item.
-
----
+There is no single cleaning method that suits every fabric. Follow the care instructions for the item you choose, and avoid soaking or machine washing unless the listing says it is suitable. When the pillows are not being used, putting them somewhere dry and sheltered is a sensible habit, particularly if the product page does not describe them as weather-resistant.
 
 ## Frequently asked questions
 
-### What are outdoor pillows used for?
+### Can I use these pillows on a balcony?
 
-Outdoor pillows are decorative or comfort accessories for seating areas such as patios, balconies and garden benches. Check each product's details to confirm its intended use.
+That depends on the individual product and how exposed your balcony is. Check the product details and care instructions before using a pillow in an outdoor area.
 
-### Can outdoor pillows be left in the rain?
+### Can outdoor pillows stay outside when it rains?
 
-Do not assume that they can. Check the product description for weather and care information. Store cushions in a sheltered, dry place when they are not being used if the product instructions do not state otherwise.
+Do not assume they can. Unless the product is specifically described as suitable for wet conditions, bring it indoors or store it in a dry, sheltered place.
 
-### How do I choose the right outdoor pillow size?
+### How can I tell which pillow size will fit my chair?
 
-Measure the seating area and compare it with the dimensions on the product page. Consider how much room you want the pillow to take up.
+Measure the seat or backrest and compare those measurements with the size listed on the product page. Leave enough room for the cushion without crowding the seating area.
 
-### Are outdoor pillow covers sold with fillers?
+### Does an outdoor pillow come with its filling?
 
-The exact product format can vary. Check the listing to see whether it is a complete pillow or a cover that requires a separate filler.
+Product formats can differ. Check the listing to confirm whether it is a complete filled pillow or a cover only.
 
 ### How should I clean an outdoor pillow?
 
-Use only the cleaning method stated in the product's care instructions. Materials and finishes can differ, so avoid soaking or machine washing unless the listing specifically allows it.
-
----
+Use the cleaning method stated on the product page. If the care details are not clear, contact the store before trying a wash method.
 
 ## Internal SEO notes (remove before publishing)
 
 - **Primary keyword:** outdoor pillows
-- **Secondary keywords:** outdoor cushions, outdoor cushion covers, patio pillows, garden cushions, balcony cushions, outdoor throw pillows
-- Keep the short introduction above the product grid and the detailed guide/FAQ below it.
-- Confirm the live assortment and exact product formats before adding specific materials, sizes or weather-resistance claims.
-- Link to Indoor Pillows and Pillows and Throws where relevant.
-- Do not claim waterproof, UV-resistant, fade-resistant or all-weather performance unless individual product specifications support it.
+- **Secondary keywords:** outdoor cushions, patio pillows, garden cushions, balcony cushions, outdoor cushion covers
+- Keep the short introduction above the product grid and the longer copy below it.
+- Confirm the current product assortment and product formats before adding named designs or material claims.
+- Link to Indoor Pillows and Pillows and Throws where useful.
+- Do not describe products as waterproof, UV-resistant, fade-resistant or all-weather unless the individual listing supports the claim.
