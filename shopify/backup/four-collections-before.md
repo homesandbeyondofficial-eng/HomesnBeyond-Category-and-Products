@@ -31,3 +31,31 @@
 ## indoor-pillow
 - SEO title: Indoor Pillow | Buy Indoor Throw Pillows Online - homesnbeyond
 - SEO description: Buy premium indoor pillows and indoor throw pillows at HomesNBeyond. Perfect decorative cushions to enhance your sofa, bed, or living room décor.
+
+# 2026-12-19 batch: SEO before update (descriptionHtml empty and custom.seo_guide unset on all seven)
+
+## outdoor-pillow
+- SEO title: Outdoor Pillow | Buy Outdoor Cushions Online - homesnbeyond
+- SEO description: Enhance your patio with outdoor pillows, outdoor cushions, and poufs from homesnbeyond. Designed for comfort, durability, and modern outdoor décor.
+
+## duvet-cover-main (collection title "Duvet Covers")
+- SEO title: Duvet Covers | Buy Duvet Covers Online - homesnbeyond Duvet Covers Collections
+- SEO description: Shop premium duvet covers online at homesnbeyond. Buy stylish cotton duvet cover sets designed for comfort, durability, and elegant bedroom décor. Perfect for modern homes.
+
+## basket-collection
+- SEO title/description: (empty)
+
+## sheet
+- SEO title/description: (empty)
+
+## duvet-covers (collection title "Kids Duvet Covers")
+- SEO title: Kids Duvet Covers | Best Duvet Covers for Kids – homesnbeyond
+- SEO description: Shop the best kids duvet covers online at HomesNBeyond. Explore soft, breathable cotton duvet covers for kids, including kids twin duvet covers designed for comfort, durability, and everyday use.
+
+## cot-fitted-sheet
+- SEO title: Cot Fitted Sheet | Buy Baby Cot Fitted Sheets Online - homesnbeyond
+- SEO description: Buy baby cot fitted sheet made with soft breathable fabric for everyday comfort. Order fitted cot sheets and cot bed waterproof fitted sheet for better mattress protection.
+
+## head-shaping-pillow
+- SEO title: Baby Head Shaping Pillow | Buy Baby Head Protector & Neck Supporter Pillows Online - homesnbeyond
+- SEO description: Shop baby head shaping pillows, head protectors, and neck supporter pillows online at HomesnBeyond. Designed for comfort, support, and healthy head development in babies.
