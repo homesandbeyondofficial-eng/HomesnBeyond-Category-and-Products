@@ -2,82 +2,78 @@
 
 **Suggested H1:** Duvet Covers and Duvet Cover Sets
 
-**SEO title:** Cotton Duvet Covers & Sets for Bedrooms | Homes N Beyond
+**SEO title:** Duvet Covers and Cotton Duvet Cover Sets | Homes N Beyond
 
-**Meta description:** Shop duvet covers and duvet cover sets at Homes N Beyond, from solid colours to striped and handcrafted designs. Compare sizes and set contents before buying.
+**Meta description:** Shop duvet covers at Homes N Beyond, with handcrafted, striped and stonewashed styles. Compare cover sizes, fabric details and set contents before ordering.
 
-**Suggested URL:** `/collections/duvet-cover-main` (keep the existing URL)
-
----
+**Suggested URL:** /collections/duvet-cover-main
 
 ## Short category introduction (above the product grid)
 
-A duvet cover can change the look of a bedroom without changing the duvet itself. The **duvet covers** at Homes N Beyond include different finishes and styles, from the Lexington Handmade Kantha design to Casablanca, Newyork and Monaco Stonewashed sets. Have a look at the product photographs, then check the size options and exactly what comes with the set.
-
----
+Sometimes the bed is the one thing in a bedroom that needs a change. A new duvet cover can give the room a different feel without replacing the duvet insert or the rest of the bedding. This collection brings together designs such as Lexington Handmade Kantha, Casablanca, Newyork and Monaco Stonewashed. Open the listings to compare their look, size and set contents before making a choice.
 
 ## Category content (place below the product grid)
 
-### Pick a duvet cover that suits the bedroom
+### A new look, without replacing the whole bed
 
-Some bedrooms call for a simple, quiet finish. Others look better with a little texture or pattern. This collection brings together a small mix of designs, so you can compare the overall look before deciding. Think about the colours already in the room, including the bed frame, curtains and pillows. A cover that works with those pieces can make the whole bed feel more settled.
+The duvet cover usually takes up more visual space than any other piece of bedding, so changing it can make quite a difference. If your room already has patterned curtains or cushions, a quieter cover may help settle the look. If the rest of the room is fairly plain, a stripe or handcrafted detail can bring in some interest.
 
-### Know what you are buying
+Think about the bed as a whole rather than choosing from the product photograph alone. Consider the headboard, bedside tables, wall colour and the bedding you already own. You may not need a perfectly matching set; two or three colours that sit well together can be enough.
 
-The products in this collection are not all described in the same way. Some listings use the term duvet cover, while others are presented as duvet cover sets. The pieces included can vary. Read the included-items section on the product page and check whether pillow shams or other matching pieces are part of the selected size.
+### Cover or set? Check what is in the pack
 
-### Measure your duvet before selecting a size
+The wording used on bedding listings matters. A duvet cover is the outer layer for a duvet insert, while a duvet cover set may include matching pillow shams or other pieces. The contents are not necessarily the same from one design to another, and some may vary by size.
 
-Duvet and bedding sizes can differ between brands and product ranges. Measure the duvet you intend to use, then compare it with the cover dimensions listed for the selected option. Check the size chart carefully rather than relying only on labels such as Twin, Queen or King. Those names are useful starting points, but the measurements are what matter.
+Before ordering, read the product's included-items details. This is especially useful if you are replacing an existing cover and only need that one piece, or if you want matching shams for the complete bed.
 
-### Fabric and finish are worth a closer look
+### Take measurements from your own duvet
 
-The collection includes different styles and product finishes. For example, the Newyork Duvet Cover Set listing specifies 200 TC, 100% cotton and a soft-washed finish. Other products may have different details. Read each product page for its own fabric composition, closure and care instructions instead of assuming they are the same across the collection.
+Twin, Queen and King are helpful size labels, but they are not a substitute for measurements. Check the length and width of your duvet insert and compare them with the cover dimensions shown for the size you intend to buy. If you are between sizes or using an insert from another brand, the measurements deserve a closer look.
 
-### Make the bed feel pulled together
+Also check the dimensions of any pillow shams included in the set. A set can look right on paper but may not suit the pillows you already have.
 
-A duvet cover is often the largest pattern or colour on the bed, so it can set the direction for the rest of the room. A solid shade can work with patterned cushions, while a striped or handcrafted design may be enough on its own. You can keep the rest of the bedding simple and add smaller accents through pillows or a throw.
+### Fabric and care are not identical across the range
 
-### A quick checklist before ordering
+Read the fabric information for the design you are interested in. For instance, the Newyork Duvet Cover Set listing specifies 200 TC, 100% cotton and a soft-washed finish. That description should not be applied to the other designs automatically. Each product page is the best place to confirm its own fabric, finish and washing instructions.
 
-- Measure the duvet and compare it with the selected cover size.
-- Check the fabric composition and finish on the individual listing.
-- Confirm the number and size of pillow shams or pillowcases included.
-- Look for the closure type if it is mentioned.
-- Read the washing and drying instructions.
-- Check the selected size and current stock status before checkout.
+If you have a particular preference, such as cotton or a certain finish, use the product details to narrow down the options rather than relying on the collection photograph.
 
----
+### A few things to check before checkout
+
+- Compare the cover dimensions with your duvet insert.
+- Confirm whether the listing is for a cover alone or a set.
+- Check the number and size of any pillow shams included.
+- Read the fabric and finish details for the selected design.
+- Look for the stated washing and drying instructions.
+- Make sure the size selected in the product options is the one you need.
 
 ## Frequently asked questions
 
-### What is the difference between a duvet cover and a duvet cover set?
+### What is included in a duvet cover set?
 
-A duvet cover is the outer cover for a duvet insert. A duvet cover set may include matching pillow shams or other pieces. The exact contents vary, so check the product description.
+It depends on the product. Some sets include matching pillow shams, while other listings may contain different pieces. Check the included-items section before placing an order.
 
-### How do I choose the right duvet cover size?
+### How do I choose the correct duvet cover size?
 
-Measure your duvet insert and compare its dimensions with the measurements shown for the selected product size. Do not rely on the size name alone.
+Measure your duvet insert and compare its length and width with the product's size chart. Use the measurements rather than relying only on the Twin, Queen or King label.
 
-### Are the duvet covers made from cotton?
+### Are all the duvet covers made from cotton?
 
-Some listings specify cotton, including the Newyork Duvet Cover Set, which lists 200 TC, 100% cotton. Check each product page for its exact fabric and finish.
+No single fabric specification should be assumed for the whole collection. The Newyork Duvet Cover Set listing, for example, specifies 200 TC, 100% cotton. Check the individual listing for the design you choose.
 
-### Do all duvet cover sets include pillow shams?
+### Will pillow shams be included?
 
-No. Included pieces can differ between products and sizes. Check the selected product's contents before ordering.
+Only if they are listed as part of that product or selected set. The number of shams may also depend on the size option.
 
-### How should I wash a duvet cover?
+### How should I wash my duvet cover?
 
-Follow the care instructions on the product page. Washing temperature, cycle and drying method can vary with the fabric and finish.
-
----
+Follow the care instructions supplied for the particular design. The suitable wash cycle and drying method can vary with fabric and finish.
 
 ## Internal SEO notes (remove before publishing)
 
 - **Primary keyword:** duvet covers
 - **Secondary keywords:** cotton duvet covers, duvet cover sets, duvet covers online, luxury duvet covers, duvet cover for queen bed, duvet cover for king bed
-- Keep the short intro above the product grid and the buying guide/FAQ below it.
-- Distinguish individual duvet covers from sets; do not imply all products contain matching shams.
-- Link to Sheets, Indoor Pillows and Quilt and Comforters where the connection is helpful.
-- Recheck product availability and specifications before publishing.
+- Keep the short introduction above the product grid and the buying information below it.
+- Do not imply every listing includes shams or shares the Newyork set's cotton specification.
+- Link to Sheets, Indoor Pillows and Quilt and Comforters where relevant.
+- Recheck the live assortment, product details and availability before publishing.
