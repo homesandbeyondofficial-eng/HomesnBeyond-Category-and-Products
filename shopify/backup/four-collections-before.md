@@ -59,3 +59,7 @@
 ## head-shaping-pillow
 - SEO title: Baby Head Shaping Pillow | Buy Baby Head Protector & Neck Supporter Pillows Online - homesnbeyond
 - SEO description: Shop baby head shaping pillows, head protectors, and neck supporter pillows online at HomesnBeyond. Designed for comfort, support, and healthy head development in babies.
+
+## 2026-12-25 batch (old SEO values before update)
+- quilts, sheets, office, accessories, mini-quilted-bag: SEO title/description were empty (theme defaults); description empty.
+- cloth-organizer: title "Cloth Organizer | Buy Cloth Organizer Storage Boxes Online in homesnbeyond"; description "Organize your space with cloth organizer, cloth box storages, and cloth organizer storage box from homesnbeyond. Designed for neat, efficient home storage."
