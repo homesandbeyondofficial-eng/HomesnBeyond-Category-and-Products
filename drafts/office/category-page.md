@@ -2,9 +2,9 @@
 
 **Suggested H1:** Office Accessories
 
-**SEO title:** Office Accessories and Desk Organizers | Homes N Beyond
+**SEO title:** Office Accessories and Desk Trays | Homes N Beyond
 
-**Meta description:** Add useful finishing touches to your work or study space with office accessories from Homes N Beyond, including organizer trays and a tissue box. Explore the collection.
+**Meta description:** Browse office accessories from Homes N Beyond, including organizer trays and a tissue and organizer box for desks, study spaces and side tables.
 
 **Suggested URL:** `/collections/office` (keep the existing URL)
 
@@ -12,63 +12,63 @@
 
 ## Short category introduction (above the product grid)
 
-A tidy desk makes everyday essentials easier to find. Explore office accessories from Homes N Beyond, including the Regent Luxe Tissue & Organizer Box, The Windsor Organizer Tray and the Regent Leatherette Tray with Metal Handle. These small details can help give a work area, study corner or side table a more considered look.
+A desk can collect a surprising number of small things: a pen, glasses, a remote, loose bits and pieces that never seem to have a home. The Homes N Beyond Office collection brings together a few pieces to help organise those surfaces, including The Windsor Organizer Tray, the Regent Leatherette Tray with Metal Handle and the Regent Luxe Tissue & Organizer Box.
 
 ---
 
 ## Category content (place below the product grid)
 
-### Give everyday desk items a proper place
+### A tray can make a busy surface feel less cluttered
 
-Pens, glasses, remotes and small desk essentials can quickly spread across a work surface. An organizer tray gives selected items a designated spot, so the desk or table is easier to clear and reset. Consider what you reach for most often before deciding which style and size will work for you.
+The things you use every day are usually the ones left lying around. A tray gives them one place to sit. It is a small change, but it can make a desk easier to clear when you need the space to work. It can also be useful on a console or side table, depending on its size and design.
 
-### Choose between a tray and an organizer box
+### Three pieces, different uses
 
-The collection includes organizer trays as well as a tissue and organizer box. A tray keeps its contents visible and within reach, while a box-style organizer offers a different way to group items. Check each product's dimensions and compartments, where listed, to make sure it suits the things you want to keep close.
+The Windsor Organizer Tray and Regent Leatherette Tray with Metal Handle are tray-style options. The Regent Luxe Tissue & Organizer Box combines a different function in one product. Think about what you want to keep nearby before choosing. If you mainly need a place for small items, a tray may be enough; if you want to keep tissues close at hand too, look at the organizer box details.
 
-### Add a finishing detail to a study or work area
+### Consider the surface where it will sit
 
-The Regent and Windsor pieces have a more dressed-up look that can sit comfortably on a desk, console or side table. Choose a finish that works with the furniture already in the room. A coordinated surface does not need many accessories; one useful organizer can be enough to make the area feel more organised.
+A tray that looks right in a product photograph may be too large for a narrow desk or bedside table. Measure the space first and compare it with the dimensions on the product page. Leave a little room around the item so it does not make the surface harder to use.
 
-### Look at the details before you buy
+### Match the finish to the room
 
-Product photographs show the overall design, but the listing should guide your final choice. Review the dimensions, materials, finish and any handle or compartment details stated for the exact item. Do not assume that every tray has the same layout or that the products are designed for the same purpose.
+These pieces can sit in a home office, study corner or living space. You may want the organizer to blend into the furniture, or you may prefer it to stand out as a decorative detail. Look at the product photographs and the finish described in the listing; do not rely on the collection name alone to determine the material.
 
-### A practical option for a home office
+### Check the details for the product you choose
 
-Office accessories can also be useful in a home study, reading corner or shared family workspace. Think about where the item will sit and whether you need to move it regularly. A tray kept near the place where you work can hold frequently used items, while a tissue box can keep a daily essential close by.
+Dimensions, materials, handles and compartments are not necessarily the same across the three items. Read the individual listing before ordering, particularly if you have a specific use in mind. For cleaning, follow the care information supplied for that product rather than using a general cleaning method.
 
 ---
 
 ## Frequently asked questions
 
-### What office accessories are available in this collection?
+### Which products are in the Office collection?
 
-The collection currently lists the Regent Leatherette Tray with Metal Handle, Regent Luxe Tissue & Organizer Box and The Windsor Organizer Tray. Check each product page for the latest details and availability.
+The collection lists The Windsor Organizer Tray, the Regent Leatherette Tray with Metal Handle and the Regent Luxe Tissue & Organizer Box. Check the live collection for current availability.
 
-### What can I keep in an organizer tray?
+### What can I keep on an organizer tray?
 
-Use the product dimensions and layout to decide what will fit. The collection imagery shows examples such as glasses, a pen and a remote, but capacity depends on the specific tray and the items you want to store.
+That depends on the tray's size and shape. Use the product dimensions to judge whether it will hold the items you want to keep together.
 
-### Is the Regent Luxe product only a tissue box?
+### Where can I use these office accessories?
 
-Its name is Regent Luxe Tissue & Organizer Box. Refer to the product listing for its exact compartments, dimensions and intended use.
+A desk or study space is an obvious place, but a tray may also suit a console or side table if the dimensions work for that surface.
 
-### Can these accessories be used outside an office?
+### Does the Regent Luxe box have storage compartments?
 
-They may also suit a study corner, console or side table, depending on the product's dimensions and your needs. Check the listing before choosing a place for it.
+Its name is Regent Luxe Tissue & Organizer Box. Check the product description and photographs for the exact layout and intended storage use.
 
-### How should I clean an organizer tray?
+### How do I clean the tray or organizer box?
 
-Follow the care guidance provided on the product page. Do not use household cleaners or moisture-sensitive cleaning methods unless the product instructions allow them.
+Use only the care instructions provided for the specific item. The recommended method may depend on its material and finish.
 
 ---
 
 ## Internal SEO notes (remove before publishing)
 
 - **Primary keyword:** office accessories
-- **Secondary keywords:** desk organizer, office desk accessories, organizer tray, desk tray, tissue organizer box, home office accessories
-- Link to Accessories only where it helps shoppers browse related carry and lifestyle items.
-- Use the current collection product names accurately; confirm stock and product specs before publication.
-- Keep the short introduction above the grid and detailed buying content below it.
-- Do not claim leather, leatherette composition, exact compartments or dimensions without confirming the individual listing.
+- **Secondary keywords:** desk accessories, desk organizer, office desk tray, organizer tray, tissue organizer box, home office accessories
+- Keep the copy focused on the three products in this collection; update it if the assortment changes.
+- Link to Accessories only where it provides a useful next step for shoppers.
+- Place the short intro above the grid and the longer content/FAQs below.
+- Verify product dimensions, materials and compartment details before making further claims.
