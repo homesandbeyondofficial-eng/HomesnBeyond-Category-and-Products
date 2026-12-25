@@ -2,9 +2,9 @@
 
 **Suggested H1:** Quilts
 
-**SEO title:** Quilts for Comfortable, Beautiful Bedrooms | Homes N Beyond
+**SEO title:** Quilts for Bedrooms | Homes N Beyond
 
-**Meta description:** Browse quilts at Homes N Beyond, from embroidered and textured quilt sets to cotton designs. Compare sizes, included pieces and product details before choosing.
+**Meta description:** Browse quilts at Homes N Beyond. Explore different patterns and finishes, then check each quilt's size, fabric, filling and set details before ordering.
 
 **Suggested URL:** `/collections/quilts` (keep the existing URL)
 
@@ -12,67 +12,67 @@
 
 ## Short category introduction (above the product grid)
 
-Give your bed a fresh look with the quilt collection from Homes N Beyond. Explore designs that range from floral embroidery and classic patterns to textured and contemporary finishes. Each quilt has its own look and specifications, so check the product details for fabric, size and any matching pieces included in the set.
+Sometimes changing the top layer is enough to give a bedroom a different feel. The Homes N Beyond quilt collection brings together designs for beds that need a little colour, pattern or texture. Browse the available styles, then open the product details to check the size, materials and whether matching pillow shams are included.
 
 ---
 
 ## Category content (place below the product grid)
 
-### Choose a quilt that suits your room
+### The quilt often sets the tone for the bed
 
-A quilt can change the feel of a bedroom without changing all the bedding. A simple design can sit comfortably with patterned sheets, while an embroidered or printed quilt can become the main feature of the bed. Think about the colours already in your room, the look of your headboard and whether you prefer a quiet finish or a more noticeable pattern.
+A patterned quilt can become the first thing you notice when you walk into a bedroom. If the room already has patterned curtains or wallpaper, a quieter design may be easier to live with. In a simpler room, an embroidered or printed quilt can add the detail that is missing. There is no single right combination; look at the colours and patterns you already have before choosing.
 
-### Look closely at the quilt set details
+### A closer look at fabric and finish
 
-The collection includes different styles, including embroidered, cotton and textured quilt sets. Product names and photographs can give you an idea of the design, but the individual listing is where to confirm the fabric composition, construction, filling and finish. These details may vary across the collection.
+Quilts can look similar in a photograph but feel and perform differently depending on their construction. Check the product listing for the fabric, filling and stitching details. Some designs may feature embroidery or decorative quilting, while others have a different finish. These are product-specific details, not features to assume across the whole collection.
 
-### Check the size before ordering
+### Measure first, especially if you like a generous drop
 
-Quilt dimensions are not the same across all designs. Before choosing Twin, Queen or King, compare the measurements on the product page with your mattress and the amount of coverage you prefer at the sides and foot of the bed. Also check whether matching pillow shams are included and how many come with the selected size.
+A quilt that barely reaches the mattress edge can give a very different look from one that falls further down the sides. Measure the mattress and compare it with the dimensions shown for the quilt. Check the size options carefully, too. If pillow shams are pictured, read the included-items section to see whether they come with the selected size or are shown only for styling.
 
-### Build the rest of your bedding around it
+### Put together the rest of the bed
 
-For a coordinated bed, pair your quilt with a fitted sheet or flat sheet in a complementary colour. A plain sheet can let an embroidered quilt stand out, while a subtle printed sheet can work well with a solid quilt. Keep the overall combination to a few colours if you want the bed to look calm and considered.
+You do not need every layer to match. A plain sheet under a detailed quilt can keep the pattern from feeling too busy. If the quilt is simple, a printed sheet or a pair of contrasting pillow covers can bring in another colour. The Sheets collection is a useful place to look when you want to change the base layer as well.
 
-### Care for your quilt according to its finish
+### Give the quilt the right care
 
-Quilts with embroidery, textured stitching or decorative details may need different care from a simpler design. Read the product-specific washing and drying instructions before cleaning. Make sure the quilt is fully dry before storing it, and avoid assuming that the same care routine applies to every product.
+Before washing, take a moment to read the care label or product instructions. Embroidery, filling and decorative stitching can affect the recommended method. Avoid using a care routine from another quilt as a guide; follow the instructions for the one you own.
 
-### A quilt set for a bedroom refresh
+### For a guest room or a bedroom update
 
-A new quilt set can be a practical way to update a master bedroom, guest room or another sleeping space. When buying as a gift, check the recipient's bed size and colour preferences first. The product page will help confirm the dimensions and whether pillow shams or other pieces are part of the set.
+A quilt set can change the look of a guest room without replacing the furniture or repainting the walls. It can also be a useful gift, provided you know the bed size. If you are unsure, check whether the recipient uses a Twin, Queen or King mattress before selecting a design.
 
 ---
 
 ## Frequently asked questions
 
-### What is included in a quilt set?
+### What should I look for when buying a quilt?
 
-It depends on the product and size selected. Some listings include matching pillow shams, but the number and dimensions can differ. Check the included-items section on the individual product page.
+Start with the size of your mattress. Then check the quilt's fabric, filling, construction, care instructions and whether pillow shams or other pieces are included.
 
-### How do I choose the right quilt size?
+### Do quilt sets include pillow shams?
 
-Check your mattress size and compare it with the quilt measurements listed for Twin, Queen or King. Consider how much overhang you want on the sides of the bed.
+Some sets may include them, but the contents can vary by design and size. The product page should list exactly what is included.
 
-### Are the quilts made from cotton?
+### How do I choose between a printed and an embroidered quilt?
 
-Some product listings specify cotton, but fabric details can vary. Read the material and composition section of the quilt you are considering.
+Think about the rest of the room. A printed quilt can bring in a noticeable pattern, while embroidery adds detail through its stitching. Choose the finish that works with your existing sheets and bedroom decor.
 
-### What is the difference between a quilt and a comforter?
+### Are all quilts in the collection made from cotton?
 
-The terms can describe different types of bedding, and construction varies by product. Check the product description, filling information and dimensions rather than relying on the name alone.
+Do not assume that every design has the same fabric. Check the material and composition listed on the individual product page.
 
-### How should I wash a quilt?
+### Can I machine wash my quilt?
 
-Follow the care instructions on its product page. Washing methods can differ depending on the fabric, filling and decorative details.
+That depends on its fabric, filling and finish. Use the care instructions supplied for the particular quilt rather than relying on a general rule.
 
 ---
 
 ## Internal SEO notes (remove before publishing)
 
 - **Primary keyword:** quilts
-- **Secondary keywords:** quilt sets, cotton quilt, embroidered quilt set, bed quilt, quilt for bedroom, Twin quilt, Queen quilt, King quilt
-- Link naturally to the Sheets and Duvet Covers collections where relevant.
-- Confirm the collection's current product mix and stock before publishing copy that names individual designs.
-- Keep the short introduction above the grid and the detailed buying guide/FAQs below it.
-- Do not generalise one product's fabric, filling, size or included shams to the whole collection.
+- **Secondary keywords:** quilt sets, bed quilts, cotton quilt, embroidered quilt, printed quilt, Twin quilt, Queen quilt, King quilt
+- Link to Sheets and Duvet Covers where the links help shoppers coordinate their bedding.
+- Verify the current product assortment and product-specific details before naming designs or describing materials.
+- Keep the short introduction above the product grid and the longer copy/FAQs below it.
+- Do not apply one item's fabric, filling, size or included shams to every quilt.
