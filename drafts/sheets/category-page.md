@@ -2,9 +2,9 @@
 
 **Suggested H1:** Bed Sheets
 
-**SEO title:** Bed Sheets and Cotton Sheet Sets | Homes N Beyond
+**SEO title:** Bed Sheets and Sheet Sets | Homes N Beyond
 
-**Meta description:** Shop bed sheets at Homes N Beyond, including printed and embroidered sheet sets. Compare fabric details, sizes and set contents to find the right fit for your bed.
+**Meta description:** Find bed sheets at Homes N Beyond, including printed and embroidered designs. Check the fabric, dimensions and pieces included before choosing a set.
 
 **Suggested URL:** `/collections/sheets` (keep the existing URL)
 
@@ -12,67 +12,63 @@
 
 ## Short category introduction (above the product grid)
 
-A well-made bed starts with the sheet you choose. Explore the Homes N Beyond Sheets collection, featuring designs such as Heritage Paisley Printed Cotton Bed Sheet Set and Celestial Knot Embroidered Percale Sheet Set. Compare the product details, available sizes and included pieces before selecting a set for your bedroom.
+A sheet is one of the parts of a bed you notice every day. In the Homes N Beyond Sheets collection, the designs include the Heritage Paisley Printed Cotton Bed Sheet Set and the Celestial Knot Embroidered Percale Sheet Set. Take a look at the patterns, then check the product pages for the exact size, fabric and pieces supplied.
 
 ---
 
 ## Category content (place below the product grid)
 
-### Find a sheet set that works with your bed
+### Start with the mattress, not the pattern
 
-Start with the mattress measurements. Check whether the product is a fitted sheet, flat sheet or a coordinated set, and read the listing to see exactly what is included. The word “set” does not always mean the same combination of pieces, so use the product specifications as your guide.
+It is easy to choose a sheet because you like its print and only later realise the size is wrong. Measure the mattress before ordering. For a fitted sheet, check the length, width and depth together. If you are buying a set, read the description to see whether it includes pillowcases or shams and how many are supplied.
 
-### Printed or embroidered: choose the look you prefer
+### Two different looks in this collection
 
-The collection includes a printed paisley design and an embroidered percale design. A printed sheet set can bring pattern into a room, while delicate embroidery gives the bed a more detailed finish. Think about your duvet cover, quilt and bedroom colours when deciding which look will work best.
+The Heritage Paisley design brings a traditional printed pattern to the bed. The Celestial Knot set takes a quieter route, with embroidery on a percale sheet. They create different moods, so think about the quilt or duvet cover that will sit on top. A detailed sheet can be the feature; a softer pattern can sit in the background.
 
-### Check fabric and thread count on the product page
+### Read the fabric information for the exact set
 
-The Celestial Knot Embroidered Percale Sheet Set is listed as 210 TC cotton. Product details may not be identical across every item, so check the composition and thread count stated on the exact sheet set you select. Avoid choosing based on a collection-wide assumption.
+The Celestial Knot Embroidered Percale Sheet Set is listed as 210 TC cotton. That specification belongs to that product. If you are considering another sheet, check its own material and thread count rather than assuming the same details apply to the entire collection.
 
-### Get the measurements right
+### Make the sheet work with the rest of the room
 
-Before ordering, compare the product dimensions with your mattress. If the listing gives fitted-sheet depth, check that measurement as well as length and width. For a set with multiple pieces, review the size chart and included-items list so you know what will arrive.
+Sheets do not have to match the quilt or duvet cover exactly. You might pick one colour from a print and repeat it in the top layer, or keep the sheet simple and let the quilt do the talking. Small choices like this can make the bed feel considered without buying a completely matching bedroom set.
 
-### Keep the bed easy to style
+### Washing and everyday care
 
-Sheets are the base layer for the rest of the bed. Pair a patterned design with a plain quilt or duvet cover, or use a quieter sheet as a background for a more decorative top layer. Matching every piece is not necessary; repeating one or two colours is often enough to make the room feel pulled together.
-
-### Read the care instructions before washing
-
-Fabric, print and embroidery can affect how a sheet should be laundered. Check the instructions on the individual product page and follow the recommended wash and drying method. This is especially useful for pieces with decorative stitching.
+Printed fabric and embroidery may have different care requirements. Check the instructions on the product page before the first wash, especially if the design has decorative stitching. Use the stated wash and drying guidance for that item.
 
 ---
 
 ## Frequently asked questions
 
-### What should I check before buying bed sheets online?
+### How do I know which bed sheet size to order?
 
-Check the mattress size, sheet dimensions, fabric composition, thread count where stated, pieces included and care instructions. For fitted sheets, pay attention to mattress depth.
+Measure the mattress and compare those measurements with the size chart on the product page. For fitted sheets, check mattress depth as well as length and width.
 
-### Are the sheets in this collection cotton?
+### What comes in a bed sheet set?
 
-The Celestial Knot Embroidered Percale Sheet Set is listed as 210 TC cotton. Check the material details of the individual product for confirmation, as the collection may include different specifications.
+The pieces can differ between products. Check the listing for the exact contents and the dimensions of each piece before ordering.
 
-### What is a percale sheet?
+### Are the sheets cotton?
 
-Percale refers to a type of weave. For this collection, use the product listing to confirm the stated fabric composition and thread count of the percale set.
+The Celestial Knot Embroidered Percale Sheet Set is listed as 210 TC cotton. Check the individual listing for the fabric details of any other design.
 
-### How do I choose the right sheet size?
+### What does percale mean?
 
-Measure the mattress and compare the measurements with the size information on the product page. If the sheet is fitted, check its depth as well.
+Percale describes a type of weave. For the Celestial Knot set, the product page provides the stated cotton and thread-count details. Refer to the listing for the full specification.
 
-### How should I care for printed or embroidered sheets?
+### How should I wash embroidered sheets?
 
-Follow the care instructions provided for the exact product. Avoid assuming that printed and embroidered designs can all be washed in the same way.
+Follow the care instructions for the particular sheet set. The recommended method may depend on its fabric and decorative stitching.
 
 ---
 
 ## Internal SEO notes (remove before publishing)
 
 - **Primary keyword:** bed sheets
-- **Secondary keywords:** cotton bed sheets, bed sheet sets, printed bed sheet set, embroidered sheet set, percale sheet set, luxury cotton sheets
-- Exact collection currently resolves to `/collections/sheets`; do not confuse it with the separate `/collections/sheet` URL.
-- Link to Quilts and Duvet Covers where those links help shoppers coordinate bedding.
-- Keep the introduction above the product grid and the buying guide/FAQs below.
-- Recheck product count and fabric details before publishing; do not use one product's 210 TC specification as a claim for every sheet.
+- **Secondary keywords:** bed sheet sets, cotton bed sheets, printed bed sheet set, embroidered sheet set, percale sheet set
+- This draft is for `/collections/sheets`, not the separate `/collections/sheet` collection.
+- Link to Quilts and Duvet Covers when it is useful for shoppers planning a complete bed.
+- Keep the short intro above the grid and the detailed content/FAQs below.
+- The 210 TC cotton detail is specific to the Celestial Knot set; do not present it as a collection-wide specification.
