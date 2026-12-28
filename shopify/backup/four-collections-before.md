@@ -63,3 +63,6 @@
 ## 2026-12-25 batch (old SEO values before update)
 - quilts, sheets, office, accessories, mini-quilted-bag: SEO title/description were empty (theme defaults); description empty.
 - cloth-organizer: title "Cloth Organizer | Buy Cloth Organizer Storage Boxes Online in homesnbeyond"; description "Organize your space with cloth organizer, cloth box storages, and cloth organizer storage box from homesnbeyond. Designed for neat, efficient home storage."
+
+## 2026-12-28 batch (old SEO values before update)
+- baby-nest, cot-bumpers, personalised, baby-shower, newborn-0-6months, birthdays: SEO title/description were empty (theme defaults); collection description empty.
